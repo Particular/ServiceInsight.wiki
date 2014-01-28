@@ -15,7 +15,7 @@ While there is a gap in the OOTB offering of such a management tool for MSMQ, th
 
 We recommend that you evaluate both these tools and find the right match for your MSMQ management needs (we actually use them internally, in [Particular Software](http://particular.net)).
 
-After significant feedback and analysis of user feedback, we have reached the conclusion that developing another MSMQ management will not provide any additional value, and will only distract ServiceInsight from fulfilling its end goals of making distributed applications easy to grok, visualize and debug. 
+After significant feedback and analysis of user feedback, we have reached the conclusion that developing another MSMQ management will not significant additional value to our users, and will only distract ServiceInsight from fulfilling its goal of making distributed applications easy to grok, visualize and debug. 
 
 #### Next steps for MSMQ Management with NServiceBus
 
