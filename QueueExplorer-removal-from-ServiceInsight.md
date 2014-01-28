@@ -34,8 +34,3 @@ We did not take this decision lightly, and we would like to know if you have any
 * [Contact us](http://particular.net/contactus).
 * [Discussion group](https://groups.google.com/forum/#!forum/particularsoftware)
 
-
-Best Regards,
-Danny Cohen
-Director of Product Development
-Particular Software
