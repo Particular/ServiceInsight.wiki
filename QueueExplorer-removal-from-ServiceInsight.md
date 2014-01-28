@@ -4,7 +4,7 @@ This feature has been removed from ServiceInsight (starting with Beta refresh 5)
 
 #### Why ? 
 
-ServiceInsight is focused on advanced visualization and debugging assistance for NServiceBus, across all support transports (and not only MSMQ).
+ServiceInsight is focused on advanced visualization and debugging for NServiceBus, across all support transports (and not only MSMQ).
 
 Most transports supported by NServiceBus have good management tools OOTB (e.g. RabbitMQ or SQL Server) and other lack (as of the writing of this page) effective tooling support OOTB (MSMQ being the best example).
 
