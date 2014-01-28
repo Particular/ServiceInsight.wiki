@@ -23,7 +23,7 @@ As described above, we highly recommend you examine any of the existing 3rd part
 
 If you have already purchased a ServiceInsight license (as part of the beta early-bird offering) we would like to offer you a free license for Cogin's Queue Explorer. Please [contact us](http://particular.net/contactus) (if we have not already contacted you and proactively offered it to you).
 
-As a limited-time offering, we will also be adding a Cogin Queue Explorer license to customers of the [Particular Software platform](http://particular.net/service-platform). Please Please [contact us](http://particular.net/contactus) for details on this offering.
+For a limited time we will also be adding a Cogin Queue Explorer license to customers of the [Particular Software platform](http://particular.net/service-platform). Please [contact us](http://particular.net/contactus) for details on this offering.
 
 #### Feedback and comments
 
