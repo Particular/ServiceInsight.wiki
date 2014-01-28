@@ -15,13 +15,13 @@ While there is a gap in the OOTB offering of such a management tool for MSMQ, th
 
 We recommend that you evaluate both these tools and find the right match for your MSMQ management needs (we actually use them internally, in [Particular Software](http://particular.net)).
 
-After significant feedback and analysis of user feedback, We have reached the conclusion that developing another MSMQ management will not provide any additional value, and will only distract ServiceInsight from fulfilling its end goals of making distributed applications easy to grok, visualize and debug. 
+After significant feedback and analysis of user feedback, we have reached the conclusion that developing another MSMQ management will not provide any additional value, and will only distract ServiceInsight from fulfilling its end goals of making distributed applications easy to grok, visualize and debug. 
 
 #### Next steps for MSMQ Management with NServiceBus
 
 As described above, we highly recommend you examine any of the existing 3rd party tools for MSMQ management. 
 
-If you have already purchased a ServiceInsight license (as part of the beta early-bird offering) we would like to offer you a free license for Cogin's Queue Explorer. Please [contact us](http://particular.net/contactus) (if we have not already contacted you and proactively offered it to you).
+If you have already purchased a ServiceInsight license (as part of the beta early-bird offering) we would like to offer you a free license for Cogin's Queue Explorer. Please [contact us](http://particular.net/contactus) (if we have not already contacted you and proactively offered it to you) to receive these licenses based on your past purchases.
 
 For a limited time we will also be adding a Cogin Queue Explorer license to customers of the [Particular Software platform](http://particular.net/service-platform). Please [contact us](http://particular.net/contactus) for details on this offering.
 
