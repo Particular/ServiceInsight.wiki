@@ -1,6 +1,6 @@
 During the initial beta releases of ServiceInsight, the application included a featured nicknamed "Queue Explorer" which provided MSMQ management features (e.g. CRUD on Queues and messages).
 
-This feature has been removed from ServiceInsight (starting with Beta refresh 5).
+This feature has been removed from ServiceInsight (starting with Beta refresh 5, available in early Feb. 2014).
 
 #### Why ? 
 
