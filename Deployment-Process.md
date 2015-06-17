@@ -10,7 +10,7 @@ Here's the steps to deploy ServiceInsight.
 
 5. Assign the step to yourself.
 
-6. Go to https://github.com/Particular/ServiceInsight/releases and verify the latest release. **DO NOT PUBLISH IT** Make sure the release is still a draft.
+6. Go to https://github.com/Particular/ServiceInsight/releases and verify the latest release. **DO NOT PUBLISH IT** Save as draft instead.
 
 7. Once you're happy with the release notes go back to Octopus Deploy and approve the step in staging.
 
